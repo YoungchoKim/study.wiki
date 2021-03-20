@@ -1,1 +1,0 @@
-Hello cho`s wiki
