@@ -51,3 +51,9 @@ T* p // 포인터
 T& r  // 참조
 T f(A) // 함수
 ```
+
+
+
+
+
+A Tour of C++ (second Edition) 책을 보고 공부했습니다.
